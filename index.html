@@ -320,11 +320,11 @@ footer a{color:var(--ottone-chiaro)}
   .voci li{grid-template-columns:1fr;gap:8px}
   .lezioni,.galleria,.contatti{padding:88px 0}
   .lezioni .testa{gap:16px;margin-bottom:40px}
-  .mosaico{grid-template-columns:1fr 1fr;grid-template-rows:auto}
-  .mosaico .foto{aspect-ratio:1/1}
-  .mosaico .foto:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
-  .mosaico .foto:nth-child(4){grid-column:auto}
-  .mosaico .foto:nth-child(5){grid-column:span 2;aspect-ratio:2/1}
+  /* su telefono le foto si vedono intere, con la loro forma originale */
+  .foto.ritratto,.mosaico .foto{aspect-ratio:auto}
+  .foto img{height:auto}
+  .mosaico{display:block;columns:2;column-gap:10px}
+  .mosaico .foto{break-inside:avoid;margin:0 0 10px}
 }
 @media (max-width:560px){
   body{font-size:1.06rem}
